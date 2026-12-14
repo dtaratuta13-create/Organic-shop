@@ -11,7 +11,7 @@ https://dtaratuta13-create.github.io/Organic-shop/
 - Sections: Hero, Mission, Benefits, Assortment, Feedbacks, FAQs, Contacts, Footer
 
 ## Technologies
-HTML, CSS, JavaScript
+HTML, CSS.
 
 ## My role
 I made the Contacts and Footer sections.
